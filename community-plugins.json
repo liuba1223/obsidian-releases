@@ -31344,5 +31344,12 @@
     "author": "Christophy",
     "description": "This plugin has not been manually reviewed by Obsidian staff. Read, comment on, and approve/request-changes on GitHub issues & PRs inside Obsidian. GitHub stays the source of truth.",
     "repo": "christophy/obsidian-github-review"
+  },
+  {
+    "id": "english-assistant",
+    "name": "English Assistant",
+    "author": "LQ",
+    "description": "This plugin has not been manually reviewed by Obsidian staff. Practice English with AI grammar checks, shadowing, roleplay chat, syntax trees, mistake analysis, and textbook mode.",
+    "repo": "liuba1223/english-assistant"
   }
 ]
